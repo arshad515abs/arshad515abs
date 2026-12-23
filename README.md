@@ -1,12 +1,7 @@
-- 👋 Hi, I’m @arshad515abs
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
-<!---
-arshad515abs/arshad515abs is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- Hi, I'm Arshad! 
+- I'm interested in: Robotics, Embedded Systems, Hardware Engineering, Drones and Computer Vision.
+- 🌱 I'm currently learning: Python and Java, along with AI, IoT and Robotics.
+- 🛠️ I love building: DIY robots, flight controllers, IoT projects and experimental hardware.
+- 📫 How to reach me: Feel free to connect with me here on GitHub!
+- 😄 Pronouns: He/Him
+- ⚡ Fun fact: I love turning crazy ideas into real-world hardware projects. I believe the best way to learn engineering is by building, experimenting and breaking things (occasionally 😅)
